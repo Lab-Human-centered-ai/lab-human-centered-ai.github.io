@@ -48,7 +48,7 @@ Open the relevant file, click the pencil icon, edit, and commit:
 | Research | `src/research.md` |
 | Members and collaborators | `src/members.md` |
 | Contact | `src/contact.md` |
-| Publications iframe and fallback | `src/publications.md` |
+| Publications redirect | `src/publications.njk` |
 | Updates archive and gallery | `src/updates.njk` |
 | Homepage | `src/index.njk` |
 | Lab email and Scholar profile | `src/_data/site.json` |
@@ -68,7 +68,7 @@ The principal investigator has a name but no verified portrait mapping, so their
 
 ## Publications
 
-Change `scholar` in `src/_data/site.json` to use another profile. The requested iframe is included, but Google Scholar may refuse third-party embedding or show an access challenge. The prominent direct link remains usable; no scraping, proxy, or manually maintained publication database is involved.
+Change `scholar` in `src/_data/site.json` to use another profile. Publications links open Google Scholar directly in the same tab. Existing `/publications/` bookmarks automatically redirect there. Google Scholar blocks iframe embedding with `X-Frame-Options: SAMEORIGIN`, so this site does not use an iframe.
 
 ## Preview on your computer
 
