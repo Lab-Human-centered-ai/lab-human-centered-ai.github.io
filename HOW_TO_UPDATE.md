@@ -1,6 +1,6 @@
 # Update Members and Updates
 
-Make changes directly on GitHub. No software installation is needed.
+Make changes directly on GitHub. 
 
 ## Update Members
 
