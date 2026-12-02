@@ -1,0 +1,8 @@
+---
+layout: base.njk
+title: Updates
+intro: News, conversations, and moments from the lab.
+permalink: /updates/
+---
+<h2>News & announcements</h2>{% if collections.news %}{% for post in collections.news | reverse %}<article class="news-row"><time datetime="{{ post.date.toISOString() }}">{{ post.date | readableDate }}</time><div><h3><a href="{{ post.url | url }}">{{ post.data.title }}</a></h3><p>{{ post.data.summary }}</p></div></article>{% endfor %}{% else %}<p>News and announcements will be added here.</p>{% endif %}
+<h2>Lab in pictures</h2><p>Conversations, presentations, and research exchanges from the lab archive.</p><div class="gallery">{% for photo in ['19','20','21','22','23','24','25','26','27','28'] %}<figure><img src="{{ ('/assets/lab-' + photo + '.webp') | url }}" alt="Lab archive: {{ loop.index }}{% if photo == '19' %}, presentation to an audience{% elif photo == '28' %}, research poster discussion{% else %}, research event{% endif %}" loading="lazy"></figure>{% endfor %}</div>

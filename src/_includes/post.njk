@@ -1,0 +1,6 @@
+---
+layout: base.njk
+---
+<p><time datetime="{{ page.date.toISOString() }}">{{ page.date | readableDate }}</time></p>
+{{ content | safe }}
+<p><a href="{{ '/updates/' | url }}">All updates</a></p>
