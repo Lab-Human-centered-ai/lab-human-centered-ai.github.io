@@ -1,92 +1,59 @@
-# How to update the lab website
+# Update Members and Updates
 
-This site uses Eleventy. Pages and news are written in Markdown; GitHub Actions builds and publishes the website after each change to `main`. You can make routine updates entirely in GitHub, without installing software.
+Make changes directly on GitHub. No software installation is needed.
 
-## Add news
+## Update Members
 
-1. Open this repository on GitHub and go to `src/news`.
-2. Choose **Add file → Create new file**.
-3. Name it `2026-12-02-your-news-title.md` (use the actual publication date).
-4. Paste the example below, replacing its date, title, summary, and text.
-5. Choose **Commit changes** to save to `main`, or open and merge a pull request if branch protection requires it.
-6. Wait for **Actions → Deploy lab website** to finish. Refresh the website. The Updates page lists every post, and the homepage shows the latest three.
+1. Open [the Members file](https://github.com/Lab-Human-centered-ai/lab-human-centered-ai.github.io/blob/main/src/members.md).
+2. Click the **pencil icon** to edit.
+3. Replace `Member name to be added` and `Role and research interests to be added` with the person's details. Leave the surrounding HTML and the top `---` block unchanged.
+4. Click **Commit changes**, select **Commit directly to main**, and confirm.
 
-```markdown
----
-title: "Your news title"
-date: 2026-12-02
-summary: "One short sentence describing the news."
----
+To add another member, paste this below an existing member and above `## Collaborators`. Replace the name and role:
 
-Write the announcement here. Use **bold text**, *italic text*, and
-[descriptive links](https://example.com) when useful.
-
-## Optional heading
-
-More details can go here.
+```html
+<div class="member">
+  <div class="avatar" aria-label="Photo to be added"></div>
+  <div>
+    <h3>Member name</h3>
+    <p>Role and research interests</p>
+  </div>
+</div>
 ```
 
-Use a unique filename. All posts in `src/news` publish immediately, including posts with future dates; keep drafts outside that folder. There are no fabricated news posts in the initial site.
-
-## Add an image to a post
-
-Upload your image to `src/assets` using **Add file → Upload files**. Use a short filename, for example `seminar.jpg`. In the Markdown post add:
-
-```markdown
-![Describe what the image shows]({{ "/assets/seminar.jpg" | url }})
-```
-
-Keep the `url` filter: it makes links work under the GitHub project subdirectory. Aim for images smaller than 1 MB. Use photos you have permission to publish.
-
-## Edit a page
-
-Open the relevant file, click the pencil icon, edit, and commit:
-
-| Website section | File |
-| --- | --- |
-| About | `src/about.md` |
-| Research | `src/research.md` |
-| Members and collaborators | `src/members.md` |
-| Contact | `src/contact.md` |
-| Publications redirect | `src/publications.njk` |
-| Updates archive and gallery | `src/updates.njk` |
-| Homepage | `src/index.njk` |
-| Lab email and Scholar profile | `src/_data/site.json` |
-| Colors and layout | `src/assets/style.css` |
-
-Leave the opening `---` metadata block intact. Quote titles that contain colons. Existing research images and lab photos were extracted from the supplied writeup. The PDF contains a logo placeholder, so the site uses a text-based H/AI mark rather than an invented official logo.
-
-## Add a member
-
-In `src/members.md`, replace the placeholder name and role. Duplicate the member block for additional people. When a portrait is available, upload it and replace the empty avatar div with:
+**Optional photo:** Open [the images folder](https://github.com/Lab-Human-centered-ai/lab-human-centered-ai.github.io/tree/main/src/assets), choose **Add file → Upload files**, upload `member-name.jpg`, and commit. In the member's block, replace the entire `<div class="avatar" ...></div>` line with:
 
 ```html
 <img class="avatar" src="{{ '/assets/member-name.jpg' | url }}" alt="Member name" style="object-fit:cover">
 ```
 
-The principal investigator has a name but no verified portrait mapping, so their portrait is also a placeholder. Confirm names, roles, image identities, and lab location before replacing placeholders.
+Use your actual image filename and member name. Without a photo, keep the empty circle.
 
-## Publications
+## Add an Update
 
-Change `scholar` in `src/_data/site.json` to use another profile. Publications links open Google Scholar in a new tab, keeping the lab website open. Existing `/publications/` bookmarks automatically redirect there. Google Scholar blocks iframe embedding with `X-Frame-Options: SAMEORIGIN`, so this site does not use an iframe.
+1. Open [the Updates folder](https://github.com/Lab-Human-centered-ai/lab-human-centered-ai.github.io/tree/main/src/news).
+2. Choose **Add file → Create new file**.
+3. Name the file `2026-12-02-your-title.md`, using your date and a unique short title.
+4. Paste this example and change the date, title, summary, and announcement:
 
-## Preview on your computer
+```markdown
+---
+title: "Your update title"
+date: 2026-12-02
+summary: "A short sentence about the update."
+---
 
-Install Node.js 22 or later and pnpm 11.25.0, then from the repository folder:
-
-```sh
-pnpm install --frozen-lockfile
-pnpm start
+Write your announcement here.
 ```
 
-Open the local URL printed in the terminal. To create a production build:
+5. Click **Commit changes**, select **Commit directly to main**, and confirm.
 
-```sh
-pnpm build
+To edit an existing update, open its `.md` file in the same folder, click the pencil, edit, and commit. Leave `news.json` unchanged. Only commit updates when ready to publish; a future date does not delay publication.
+
+**Optional image:** Upload a photo to [the images folder](https://github.com/Lab-Human-centered-ai/lab-human-centered-ai.github.io/tree/main/src/assets), then add this to the announcement using your filename:
+
+```markdown
+![Describe the photo]({{ "/assets/event.jpg" | url }})
 ```
 
-Generated output goes into `_site` and is not committed. The published site uses the root path `/`, matching the local preview.
-
-## Correct a mistake
-
-Use the file's GitHub history to recover an earlier version, or revert the relevant commit. Committing the correction triggers a fresh deployment. If a deployment fails, open its Actions log, fix the reported error, and commit again. Never place passwords or private participant data in the site repository.
+After each commit, wait for the latest [Deploy lab website run](https://github.com/Lab-Human-centered-ai/lab-human-centered-ai.github.io/actions) to show a green check, then refresh [the website](https://lab-human-centered-ai.github.io/). Updates appear automatically on the Updates page; the homepage shows the latest three.
