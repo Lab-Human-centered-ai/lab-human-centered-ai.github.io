@@ -1,5 +1,7 @@
 # Human-Centered AI Lab
 
+Live website: https://lab-human-centered-ai.github.io/
+
 A small, responsive Eleventy website for the Human-Centered AI Lab. Markdown content, no database, no frontend framework runtime, and automatic GitHub Pages deployment.
 
 - [How to update content and add news](HOW_TO_UPDATE.md)

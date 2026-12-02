@@ -1,30 +1,32 @@
 # Host the lab website on GitHub Pages
 
-## Enable hosting for the requested repository
+The website is hosted at https://lab-human-centered-ai.github.io/.
 
-1. Open https://github.com/Lab-Human-centered-ai/human-centered-ai-lab/settings/pages as a repository administrator.
-2. Under **Build and deployment → Source**, select **GitHub Actions**.
-3. Open **Actions → Deploy lab website → Run workflow**, choose `main`, and run it. Future commits to `main` deploy automatically.
-4. Wait for the build and deploy jobs to turn green. The deployment provides the live URL.
+The repository is https://github.com/Lab-Human-centered-ai/lab-human-centered-ai.github.io.
+Its name matches the organization’s default Pages domain, so the site is served at the root with no repository path.
 
-Expected address for this repository:
+## Deploy updates
 
-https://lab-human-centered-ai.github.io/human-centered-ai-lab/
+1. Commit and push changes to `main`.
+2. Open **Actions → Deploy lab website** and wait for the build and deploy jobs to succeed.
+3. Visit https://lab-human-centered-ai.github.io/.
 
-The workflow automatically sets the path prefix for project repositories, so navigation and images work at this address. If Actions is disabled, enable it in the repository settings. GitHub Free requires a public repository for Pages; private-repository Pages availability depends on your plan. If the first push workflow fails before Pages is enabled, rerun it after step 2.
+Under **Settings → Pages → Build and deployment**, the source must be **GitHub Actions**. It is already enabled. To redeploy without a commit, open the workflow and choose **Run workflow** on `main`.
 
-## About the requested human-centered-ai-lab.github.io address
+The workflow detects the `.github.io` repository name and sets `PATH_PREFIX=/`. No custom domain or DNS changes are needed.
 
-GitHub's default domain is based on the account or organization that owns the repository. Merely naming a repository `human-centered-ai-lab` does not give it `human-centered-ai-lab.github.io`.
+## Local preview
 
-For exactly `https://human-centered-ai-lab.github.io/`, you need an account or organization named `human-centered-ai-lab` and a repository under that owner named `human-centered-ai-lab.github.io`. Availability and ownership of that account must be established separately. Copy or transfer the website there, enable Pages with GitHub Actions, and run the workflow. The workflow detects `.github.io` repository names and builds at `/` automatically.
+From the checkout, run `pnpm install --frozen-lockfile`, then `pnpm start`. Keep that terminal running and open the URL it prints. Localhost only works while its server is running.
 
-Alternatively, retain the current organization and use an organization homepage repository named `lab-human-centered-ai.github.io`, giving `https://lab-human-centered-ai.github.io/`. The supplied site has been prepared for the requested existing repository; no organization or repository has been renamed.
+## Repository rename
 
-Do not put another organization's `github.io` address in the custom domain field. If you later obtain a custom domain, configure DNS using GitHub's instructions and adjust the workflow's `PATH_PREFIX` to `/`.
+The local checkout folder may still be named `human-centered-ai-lab`. Its Git remote now points to the renamed repository. Other contributors can update their checkout with:
 
-## Official references
+```sh
+git remote set-url origin https://github.com/Lab-Human-centered-ai/lab-human-centered-ai.github.io.git
+```
 
-- https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages
-- https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
-- https://www.11ty.dev/docs/languages/markdown/
+## Official reference
+
+https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages

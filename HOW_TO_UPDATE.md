@@ -85,7 +85,7 @@ Open the local URL printed in the terminal. To create a production build:
 pnpm build
 ```
 
-Generated output goes into `_site` and is not committed. For a project-path preview, build with `PATH_PREFIX=/human-centered-ai-lab/ pnpm build` and serve the output under that directory path.
+Generated output goes into `_site` and is not committed. The published site uses the root path `/`, matching the local preview.
 
 ## Correct a mistake
 
