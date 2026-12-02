@@ -68,7 +68,7 @@ The principal investigator has a name but no verified portrait mapping, so their
 
 ## Publications
 
-Change `scholar` in `src/_data/site.json` to use another profile. Publications links open Google Scholar directly in the same tab. Existing `/publications/` bookmarks automatically redirect there. Google Scholar blocks iframe embedding with `X-Frame-Options: SAMEORIGIN`, so this site does not use an iframe.
+Change `scholar` in `src/_data/site.json` to use another profile. Publications links open Google Scholar in a new tab, keeping the lab website open. Existing `/publications/` bookmarks automatically redirect there. Google Scholar blocks iframe embedding with `X-Frame-Options: SAMEORIGIN`, so this site does not use an iframe.
 
 ## Preview on your computer
 

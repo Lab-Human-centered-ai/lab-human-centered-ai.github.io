@@ -13,4 +13,4 @@ Apart from deep learning-based approaches, the lab also investigates programmed 
 
 Our research also contributes to the emerging field of robot gender studies by grounding agent design in sociological theories of human gender, moving beyond the current limitations of literature that often relies on binary gender models and lacks theoretical depth. To address the problem of unconscious genderization and stereotypical biases in human-AI interactions, which can lead to abusive actions toward gendered agents and perpetuate harm against real women, we study morphological features of embodied AI to develop inclusive designs for agents that actively work toward the subversion of gender stereotyping.
 
-Explore our [research]({{ "/research/" | url }}), browse our [publications]({{ site.scholar }}), or [contact us]({{ "/contact/" | url }}) to collaborate or join the lab.
+Explore our [research]({{ "/research/" | url }}), browse our <a href="{{ site.scholar }}" target="_blank" rel="noopener noreferrer" aria-label="Publications (opens in a new tab)">publications</a>, or [contact us]({{ "/contact/" | url }}) to collaborate or join the lab.
