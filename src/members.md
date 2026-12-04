@@ -27,11 +27,13 @@ permalink: /members/
 </div>
 </article>
 <article class="member member-profile">
-<div class="member-photo"><img src="{{ '/assets/members/snigdha.jpg' | url }}" alt="Snigdha" loading="lazy" style="object-position:50% 40%"></div>
+<div class="member-photo"><img src="{{ '/assets/members/snigdha.jpg' | url }}" alt="Snigdha Motadaka" loading="lazy" style="object-position:50% 40%"></div>
 <div class="member-copy">
-<h3>Snigdha</h3>
-<p class="member-role">Role to be added</p>
-<p>Biography to be added.</p>
+<h3>Snigdha Motadaka</h3>
+<p class="member-role">Master’s student, University of New Brunswick</p>
+<p>Snigdha Motadaka is a master’s student at the University of New Brunswick, conducting thesis research at the Canadian Institute for Cybersecurity on the integrity of visual data. A complementary research study examines how AI assistants’ visual design and cues influence human behavior, drawing on human-computer interaction literature and simulation studies.</p>
+<p>Snigdha’s interests span trustworthy AI, cybersecurity, data governance, and human-in-the-loop systems. Their professional experience includes AI data quality, secure automation, and financial data analysis, with a focus on building reliable, auditable systems.</p>
+<p class="member-links"><a href="https://motadaka.com/" target="_blank" rel="noopener noreferrer">Personal website</a></p>
 
 </div>
 </article>
