@@ -31,8 +31,8 @@ permalink: /members/
 <div class="member-copy">
 <h3>Snigdha Motadaka</h3>
 <p class="member-role">Master’s student, University of New Brunswick</p>
-<p>Snigdha Motadaka is a master’s student at the University of New Brunswick, conducting thesis research at the Canadian Institute for Cybersecurity on the integrity of visual data. A complementary research study examines how AI assistants’ visual design and cues influence human behavior, drawing on human-computer interaction literature and simulation studies.</p>
-<p>Snigdha’s interests span trustworthy AI, cybersecurity, data governance, and human-in-the-loop systems. Their professional experience includes AI data quality, secure automation, and financial data analysis, with a focus on building reliable, auditable systems.</p>
+<p>Snigdha Motadaka is a master’s student at the University of New Brunswick, conducting thesis research at the Canadian Institute for Cybersecurity on the integrity of informational content across the internet. Her work with the Human-Centered AI Lab examines the psychological and societal influences of gendered AI assistants.</p>
+<p>Her research interests include large language models, machine learning, reward learning, reward hacking, and cybersecurity frameworks. Her professional experience includes AI data quality, secure automation, and financial data analysis, with a focus on building reliable, auditable systems.</p>
 <p class="member-links"><a href="https://motadaka.com/" target="_blank" rel="noopener noreferrer">Personal website</a></p>
 
 </div>
