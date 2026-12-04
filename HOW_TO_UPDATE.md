@@ -6,28 +6,24 @@ Make changes directly on GitHub.
 
 1. Open [the Members file](https://github.com/Lab-Human-centered-ai/lab-human-centered-ai.github.io/blob/main/src/members.md).
 2. Click the **pencil icon** to edit.
-3. Replace `Member name to be added` and `Role and research interests to be added` with the person's details. Leave the surrounding HTML and the top `---` block unchanged.
+3. Find the person's name and edit their role or biography. Leave the HTML tags and the top `---` block unchanged.
 4. Click **Commit changes**, select **Commit directly to main**, and confirm.
 
-To add another member, paste this below an existing member and above `## Collaborators`. Replace the name and role:
+To add someone, copy a complete `<article class="member member-profile">` block, ending at `</article>`, into **Current members**, **Previous members**, or **Collaborators**. Change the name, role, biography, and links. To move someone to Previous members, move their entire block under that heading.
+
+**Photo:** Open [the member photos folder](https://github.com/Lab-Human-centered-ai/lab-human-centered-ai.github.io/tree/main/src/assets/members), choose **Add file → Upload files**, upload the photo, and commit. Update the filename in the person's `<img>` line. For example:
 
 ```html
-<div class="member">
-  <div class="avatar" aria-label="Photo to be added"></div>
-  <div>
-    <h3>Member name</h3>
-    <p>Role and research interests</p>
-  </div>
+<div class="member-photo">
+  <img src="{{ '/assets/members/member-name.jpg' | url }}" alt="Member name" loading="lazy">
 </div>
 ```
 
-**Optional photo:** Open [the images folder](https://github.com/Lab-Human-centered-ai/lab-human-centered-ai.github.io/tree/main/src/assets), choose **Add file → Upload files**, upload `member-name.jpg`, and commit. In the member's block, replace the entire `<div class="avatar" ...></div>` line with:
+Without a photo, use an empty circle:
 
 ```html
-<img class="avatar" src="{{ '/assets/member-name.jpg' | url }}" alt="Member name" style="object-fit:cover">
+<div class="member-photo member-photo-placeholder" role="img" aria-label="Photo to be added"></div>
 ```
-
-Use your actual image filename and member name. Without a photo, keep the empty circle.
 
 ## Add an Update
 
