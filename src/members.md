@@ -27,7 +27,7 @@ permalink: /members/
 </div>
 </article>
 <article class="member member-profile">
-<div class="member-photo"><img src="{{ '/assets/members/snigdha.jpg' | url }}" alt="Snigdha Motadaka" loading="lazy" style="object-position:50% 40%"></div>
+<div class="member-photo"><img src="{{ '/assets/members/snigdha-motadaka.png' | url }}" alt="Snigdha Motadaka" loading="lazy" style="object-position:50% 40%"></div>
 <div class="member-copy">
 <h3>Snigdha Motadaka</h3>
 <p class="member-role">Master’s student, University of New Brunswick</p>
